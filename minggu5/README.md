@@ -48,4 +48,6 @@ _Jawaban:_
             }  
         }
     ```
-
+3.  Penjelasan : 
+    - Faktor *= i; digunakan pada perulangan (iteratif) untuk menghitung faktorial secara bertahap.
+    - int faktor = n * faktorialDC(n-1); digunakan pada rekursi (Divide and Conquer) dengan memanggil method yang sama hingga mencapai kondisi dasar.
