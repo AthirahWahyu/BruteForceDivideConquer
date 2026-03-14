@@ -70,3 +70,23 @@ _Jawaban:_
 
 1.  Method pangkatBF() menghitung pangkat menggunakan perulangan (iteratif) dengan mengalikan basis berulang kali, sedangkan pangkatDC() menghitung pangkat menggunakan rekursi dengan metode Divide and Conquer yang memecah perhitungan menjadi bagian yang lebih kecil sehingga lebih efisien.
 2.  Ya termasuk, tahap combine sudah termasuk dalam kode tersebut, khususnya pada method pangkatDC(). Tahap combine pada kode pangkatDC() terdapat pada bagian perkalian hasil pemanggilan rekursif, yaitu saat hasil pangkatDC(a, n/2) digabungkan (dikalikan) untuk menghasilkan nilai pangkat yang benar.
+3.  Method pangkatBF() bisa dibuat tanpa parameter karena nilai yang dibutuhkan sudah tersedia dalam atribut class Pangkat, sehingga method dapat langsung menggunakan nilai dan pangkat untuk menghitung hasil perpangkatan.
+
+    - Method pangkatBF() tanpa parameter : 
+    ```java 
+        int pangkatBF(){
+            int hasil = 1;
+            for(int i = 0; i < pangkat; i++){
+                hasil = hasil * nilai;
+            }
+            return hasil;
+        }
+    ```
+
+    Penjelasan :
+    - Method tidak lagi menerima parameter a dan n
+    - Variabel nilai digunakan sebagai basis
+    - Variabel pangkat digunakan sebagai jumlah perulangan
+    - Perulangan akan mengalikan nilai sebanyak pangkat kali untuk mendapatkan hasil perpangkatan.
+
+    Jadi, method ini langsung menggunakan atribut yang sudah ada pada class Pangkat untuk menghitung nilai pangkat tanpa perlu menerima parameter lagi.
