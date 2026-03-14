@@ -119,3 +119,14 @@ _Pertanyaan:_
 _Jawaban:_
 
 1.  Variabel mid digunakan untuk menentukan titik tengah array agar data dapat dibagi menjadi dua bagian (kiri dan kanan) dalam proses Divide and Conquer, sehingga perhitungan total dapat dilakukan secara rekursif dan bagian yang lebih kecil.
+2.  Kedua statement tersebut berfungsi untuk menghitung total nilai pada bagian kiri dan kanan array secara rekursif, sesuai dengan konsep Divide and Conquer, kemudian hasilnya digabungkan untuk mendapatkan total keseluruhan.
+    - Penjelasan : 
+    1.  double lsum = totalDC(arr, l, mid);
+    Statement ini digunakan untuk menghitung total nilai pada bagian kiri array, yaitu dari indeks 1 sampai mid. Method totalDC() dipanggil kembali untuk memproses bagian tersebut hingga mencapai kondisi dasar.
+    2.  double rsum = totalDC(arr, mid+1, r);
+    Statement ini digunakan untuk menghihtung total nilai pada bagian kanan array, yaitu dari indeks mid+1 sampai r. Sama seperti sebelumnya, method dipanggil kembali secara rekursif sampai tersisa satu elemen.
+
+    Setelah kedua bagian tersebut dihitung, hasilnya akan digabungkan (combine) dengan cara dijumlahkan : 
+    ```java 
+        return lsum + rsum;
+    ```
