@@ -52,3 +52,20 @@ _Jawaban:_
     - Faktor *= i; digunakan pada perulangan (iteratif) untuk menghitung faktorial secara bertahap.
     - int faktor = n * faktorialDC(n-1); digunakan pada rekursi (Divide and Conquer) dengan memanggil method yang sama hingga mencapai kondisi dasar.
 4.  Method faktorialBF() dan faktorialDC() memiliki tujuan yang sama yaitu menghitung nilai faktorial, tetapi cara kerjanya berbeda. Method faktorialBF() menggunakan perulangan (iterasi) seperti for atau while untuk mengalikan angka secara bertahap dari 1 sampai n. Sedangkan mathod faktorialDC() menggunakan rekursi (Divide dan Conquer), yaitu method memaggil dirinya sendiri dengan nilai yang lebih kecil (n-1) hingga mencapai kondisi dasar (n = 1). Jadi, perbedaan utamanya terletak pada cara proses perhitungannya, yaitu iterasi pada BF dan rekursi pada DC.
+
+## - Percobaan 2 : Menghitung Hasil Pangkat dengan Algoritma Brute Force dan Divide and Conquer 
+
+## - Percobaan 2 : Verifikasi Hasil Percobaan 
+
+![Verifikasi2](./Verifikasi2.png)
+
+_Pertanyaan:_
+
+1.  Jelaskan mengenai perbedaan 2 method yang dibuat yaitu pangkatBF() dan pangkatDC()!
+2.	Apakah tahap combine sudah termasuk dalam kode tersebut?Tunjukkan!
+3.	Pada method pangkatBF()terdapat parameter untuk melewatkan nilai yang akan dipangkatkan dan pangkat berapa, padahal di sisi lain di class Pangkat telah ada atribut nilai dan pangkat, apakah menurut Anda method tersebut tetap relevan untuk memiliki parameter? Apakah bisa jika method tersebut dibuat dengan tanpa parameter? Jika bisa, seperti apa method pangkatBF() yang tanpa parameter?
+4.	Tarik tentang cara kerja method pangkatBF() dan pangkatDC()!
+
+_Jawaban:_
+
+1.  Method pangkatBF() menghitung pangkat menggunakan perulangan (iteratif) dengan mengalikan basis berulang kali, sedangkan pangkatDC() menghitung pangkat menggunakan rekursi dengan metode Divide and Conquer yang memecah perhitungan menjadi bagian yang lebih kecil sehingga lebih efisien.
