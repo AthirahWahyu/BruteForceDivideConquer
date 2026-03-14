@@ -130,3 +130,4 @@ _Jawaban:_
     ```java 
         return lsum + rsum;
     ```
+3.  Penjumlahan lsum + rsum dilakukan untuk menggabungkan hasil perhitungan dari submasalah kiri dan kanan, sehingga diperoleh total keuntungan seluruh elemen array sesuai dengan konsep combine dalam algoritma Divide and Conquer.
