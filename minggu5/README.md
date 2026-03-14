@@ -90,3 +90,7 @@ _Jawaban:_
     - Perulangan akan mengalikan nilai sebanyak pangkat kali untuk mendapatkan hasil perpangkatan.
 
     Jadi, method ini langsung menggunakan atribut yang sudah ada pada class Pangkat untuk menghitung nilai pangkat tanpa perlu menerima parameter lagi.
+4.  - Method pangkatBF() menghitung nilai perpangkatan menggunakan perulangan (iterasi). Basis akan dikalikan secara berulang sebanyak nilai pangkat menggunakan perulangan for sampai jumlah perulangan terpenuhi. Cara ini sederhana tetapi jumlah operasi perkaliannya bertambah sesuai besar nilai pangkat.
+    - Sedangkan method pangkatDC() menggunakan algoritma Divide and Conquer (rekursi). Method ini memecah perhitungan pangkat menjadi masalah yang lebih kecil dengan memanggil method yang sama menggunakan n/2, kemudian hasilnya digabungkan kembali unutuk mendapatkan hasil akhir. Cara ini lebih efisien karena jumlah perhitungannya lebih sedikit dibandingkan metode perulangan.
+
+    Jadi, perbedaan utama keduannya adalah pangkatBF() menggunakan iterasi (Brute Force) sedangkan pangkatDC() menggunakan rekursi dengan pendekatan Divide and Conquer.
