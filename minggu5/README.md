@@ -51,3 +51,4 @@ _Jawaban:_
 3.  Penjelasan : 
     - Faktor *= i; digunakan pada perulangan (iteratif) untuk menghitung faktorial secara bertahap.
     - int faktor = n * faktorialDC(n-1); digunakan pada rekursi (Divide and Conquer) dengan memanggil method yang sama hingga mencapai kondisi dasar.
+4.  Method faktorialBF() dan faktorialDC() memiliki tujuan yang sama yaitu menghitung nilai faktorial, tetapi cara kerjanya berbeda. Method faktorialBF() menggunakan perulangan (iterasi) seperti for atau while untuk mengalikan angka secara bertahap dari 1 sampai n. Sedangkan mathod faktorialDC() menggunakan rekursi (Divide dan Conquer), yaitu method memaggil dirinya sendiri dengan nilai yang lebih kecil (n-1) hingga mencapai kondisi dasar (n = 1). Jadi, perbedaan utamanya terletak pada cara proses perhitungannya, yaitu iterasi pada BF dan rekursi pada DC.
