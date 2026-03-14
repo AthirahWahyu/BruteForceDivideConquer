@@ -133,3 +133,114 @@ _Jawaban:_
 3.  Penjumlahan lsum + rsum dilakukan untuk menggabungkan hasil perhitungan dari submasalah kiri dan kanan, sehingga diperoleh total keuntungan seluruh elemen array sesuai dengan konsep combine dalam algoritma Divide and Conquer.
 4.  Ya, ada. Base case dari method totalDC() adalah saat l == r. Base case pada method totalDC() adalah l == r, yang menandakan bahwa proses pembagian array sudah mencapai satu elemen sehingga nilai tersebut langsung dikembalikan tanpa rekursi lagi.
 5.  Method totalDC() bekerja menggunakan algoritma Divide and Conquer, yaitu dengan membagi array menjadi dua bagian sampai mencapai kondisi dasar (base case) ketika hanya tersisa satu elemen (l == r). Setiap bagian array kemudian dihitung jumlahnya secara rekursif untuk bagian kiri dan kanan. Setelah itu, hasil dari kedua bagian tersebut digabungkan dengan cara dijumlahkan sehingga diperoleh total seluruh elemen dalam array. Dengan cara ini, perhitungan total dilakukan dengan membagi masalah menjadi bagian yang lebih kecil lalu menggabungkan hasilnya kembali.
+
+# Latihan Praktikum
+
+1.  - Code pada class Mahasiswa :
+    ```java
+        package minggu5;
+
+        public class Mahasiswa {
+            String nama;
+            String nim;
+            int tahunMasuk;
+            int uts;
+            int uas;
+
+            Mahasiswa(String nama, String nim, int tahunMasuk, int uts, int uas){
+                this.nama = nama;
+                this.nim = nim;
+                this.tahunMasuk = tahunMasuk;
+                this.uts = uts;
+                this.uas = uas;
+            }
+            
+        }
+    ```
+    - Code pada class NilaiMahasiswa :
+    ```java
+        package minggu5;
+
+        public class NilaiMahasiswa {
+
+            // Divide and Conquer mencari nilai UTS tertinggi
+            int maxUTS(int arr[], int l, int r){
+                if (l == r) {
+                    return arr[l];
+                }
+                int mid = (l + r) / 2;
+                int lmax = maxUTS(arr, l, mid);
+                int rmax = maxUTS(arr, mid+1, r);
+
+                return (lmax > rmax) ? lmax : rmax;
+            }
+
+            // Divide and Conquer mencari nilai UTS terendah
+            int minUTS(int arr[], int l, int r){
+                if (l == r) {
+                    return arr[l];
+                }
+                int mid = (l + r) / 2;
+                int lmin = minUTS(arr, l, mid);
+                int rmin = minUTS(arr, mid+1, r);
+
+                return (lmin < rmin) ? lmin : rmin;
+            }
+
+            // Brute Force menghitung rata-rata nilai UAS
+            double rataUAS(int arr[]){
+                int total = 0;
+
+                for(int i = 0; i < arr.length; i++){
+                    total += arr[i];
+                }
+                return (double) total / arr.length;
+            }
+        }
+    ```
+    - Code pada class MainNilaiMahasiswa :
+    ```java 
+        package minggu5;
+
+        public class MainNilaiMahasiswa {
+            public static void main(String[] args) {
+                
+                Mahasiswa[] mhs = {
+                    new Mahasiswa("Ahmad", "220101001", 2022, 78, 82),
+                    new Mahasiswa("Budi", "220101002", 2022, 85, 88),
+                    new Mahasiswa("Cindy", "220101003", 2021, 90, 87),
+                    new Mahasiswa("Dian", "220101004", 2021, 76, 79),
+                    new Mahasiswa("Eko", "220101005", 2023, 92, 95),
+                    new Mahasiswa("Fajar", "220101006", 2020, 88, 85),
+                    new Mahasiswa("Gina", "220101007", 2023, 80, 83),
+                    new Mahasiswa("Hadi", "220101008", 2020, 82, 84)
+                };
+
+                int uts[] = new int[mhs.length];
+                int uas[] = new int[mhs.length];
+
+                for(int i = 0; i < mhs.length; i++){
+                    uts[i] = mhs[i].uts;
+                    uas[i] = mhs[i].uas;
+                }
+
+                NilaiMahasiswa nm = new NilaiMahasiswa();
+
+                int maxUTS = nm.maxUTS(uts, 0, uts.length-1);
+                int minUTS = nm.minUTS(uts, 0, uts.length-1);
+                double rataUAS = nm.rataUAS(uas);
+
+                System.out.println("Nilai UTS Tertinggi (DC): " + maxUTS);
+                System.out.println("Nilai UTS Terendah (DC): " + minUTS);
+                System.out.println("Rata-rata Nilai UAS (BF): " + rataUAS);
+            }
+            
+        }
+    ```
+
+    Output : 
+
+    ![OutputLatihan](./OutputLatihan.png)
+
+
+
