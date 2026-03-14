@@ -131,3 +131,4 @@ _Jawaban:_
         return lsum + rsum;
     ```
 3.  Penjumlahan lsum + rsum dilakukan untuk menggabungkan hasil perhitungan dari submasalah kiri dan kanan, sehingga diperoleh total keuntungan seluruh elemen array sesuai dengan konsep combine dalam algoritma Divide and Conquer.
+4.  Ya, ada. Base case dari method totalDC() adalah saat l == r. Base case pada method totalDC() adalah l == r, yang menandakan bahwa proses pembagian array sudah mencapai satu elemen sehingga nilai tersebut langsung dikembalikan tanpa rekursi lagi.
