@@ -69,3 +69,4 @@ _Pertanyaan:_
 _Jawaban:_
 
 1.  Method pangkatBF() menghitung pangkat menggunakan perulangan (iteratif) dengan mengalikan basis berulang kali, sedangkan pangkatDC() menghitung pangkat menggunakan rekursi dengan metode Divide and Conquer yang memecah perhitungan menjadi bagian yang lebih kecil sehingga lebih efisien.
+2.  Ya termasuk, tahap combine sudah termasuk dalam kode tersebut, khususnya pada method pangkatDC(). Tahap combine pada kode pangkatDC() terdapat pada bagian perkalian hasil pemanggilan rekursif, yaitu saat hasil pangkatDC(a, n/2) digabungkan (dikalikan) untuk menghasilkan nilai pangkat yang benar.
