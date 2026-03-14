@@ -94,3 +94,28 @@ _Jawaban:_
     - Sedangkan method pangkatDC() menggunakan algoritma Divide and Conquer (rekursi). Method ini memecah perhitungan pangkat menjadi masalah yang lebih kecil dengan memanggil method yang sama menggunakan n/2, kemudian hasilnya digabungkan kembali unutuk mendapatkan hasil akhir. Cara ini lebih efisien karena jumlah perhitungannya lebih sedikit dibandingkan metode perulangan.
 
     Jadi, perbedaan utama keduannya adalah pangkatBF() menggunakan iterasi (Brute Force) sedangkan pangkatDC() menggunakan rekursi dengan pendekatan Divide and Conquer.
+
+## - Percobaan 3 : Menghitung Sum Array dengan Algoritma Brute Force dan Divide and Conquer 
+
+## - Percobaan 3 : Verifikasi Hasil Percobaan 
+
+![Verifikasi3](./Verifikasi3.png)
+
+_Pertanyaan:_
+
+1.  Kenapa dibutuhkan variable mid pada method TotalDC()?
+2.	Untuk apakah statement di bawah ini dilakukan dalam TotalDC()?
+    ```java
+        double lsum = totalDC(arr,l, mid);
+        double rsum = totalDC(arr, mid+1, r);
+    ```
+3.	Kenapa diperlukan penjumlahan hasil lsum dan rsum seperti di bawah ini?
+    ```java
+        return lsum+rsum;
+    ```
+4.	Apakah base case dari totalDC()?
+5.	Tarik Kesimpulan tentang cara kerja totalDC()
+
+_Jawaban:_
+
+1.  Variabel mid digunakan untuk menentukan titik tengah array agar data dapat dibagi menjadi dua bagian (kiri dan kanan) dalam proses Divide and Conquer, sehingga perhitungan total dapat dilakukan secara rekursif dan bagian yang lebih kecil.
